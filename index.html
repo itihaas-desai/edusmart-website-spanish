@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduSmart — Aprende de Manera Inteligente</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #f9fafc, #e8f0ff);
+      background-image: url('https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1500&q=80');
+      background-size: cover;
+      background-position: center;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(6px);
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      color: #2563eb;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s, background 0.3s;
+      padding: 8px 14px;
+      border-radius: 6px;
+    }
+
+    nav a:hover {
+      background: #e0ebff;
+      color: #2563eb;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 20px;
+      background: rgba(255, 255, 255, 0.75);
+      margin: 40px auto;
+      width: 80%;
+      border-radius: 24px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      color: #1e3a8a;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      color: #444;
+      margin-bottom: 24px;
+    }
+
+    .hero button {
+      background: linear-gradient(90deg, #2563eb, #3b82f6);
+      color: #fff;
+      border: none;
+      padding: 14px 30px;
+      font-size: 16px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    .hero button:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(90deg, #1d4ed8, #2563eb);
+    }
+
+    section {
+      padding: 60px 20px;
+      background: #fff;
+      border-radius: 24px;
+      width: 85%;
+      margin: 40px auto;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    }
+
+    section h3 {
+      text-align: center;
+      color: #1d4ed8;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #f8faff;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .card h4 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #1e3a8a;
+      color: #fff;
+      text-align: center;
+      padding: 25px 10px;
+      font-size: 14px;
+      margin-top: 40px;
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 { font-size: 32px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EduSmart</h1>
+    <nav>
+      <a href="#about">Acerca de</a>
+      <a href="#courses">Cursos</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Aprende de Manera Inteligente con EduSmart</h2>
+    <p>Empoderamos a estudiantes y profesionales a través de experiencias de aprendizaje en línea inteligentes, accesibles y creativas. Desarrolla tus habilidades y transforma tu futuro con EduSmart.</p>
+    <button>Explorar Cursos</button>
+  </div>
+
+  <section id="about">
+    <h3>Acerca de EduSmart</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Aprendizaje Personalizado</h4>
+        <p>Cursos adaptativos diseñados para ajustarse a tu estilo y ritmo de aprendizaje únicos.</p>
+      </div>
+      <div class="card">
+        <h4>Instructores Expertos</h4>
+        <p>Aprende directamente de profesionales y líderes de la industria de todo el mundo.</p>
+      </div>
+      <div class="card">
+        <h4>Acceso Flexible</h4>
+        <p>Accede a tus lecciones en cualquier momento, en cualquier lugar y desde cualquier dispositivo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses">
+    <h3>Cursos Populares</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Ciencia de Datos</h4>
+        <p>Domina el análisis de datos, la visualización y las técnicas de aprendizaje automático.</p>
+      </div>
+      <div class="card">
+        <h4>Desarrollo Web</h4>
+        <p>Crea sitios web modernos y receptivos utilizando HTML, CSS y JavaScript.</p>
+      </div>
+      <div class="card">
+        <h4>IA y Automatización</h4>
+        <p>Aprende conceptos de inteligencia artificial y automatiza flujos de trabajo reales con herramientas inteligentes.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 EduSmart — Aprende de Manera Inteligente (Español)
+  </footer>
+</body>
+</html>
